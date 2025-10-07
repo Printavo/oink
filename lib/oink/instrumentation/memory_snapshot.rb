@@ -23,7 +23,7 @@ module Oink
     class WindowsMemorySnapshot
 
       begin
-        require 'win32ole'
+        require 'win32ole' if RUBY_PLATFORM =~ /mswin|mingw|cygwin/
       rescue LoadError
       end
 
